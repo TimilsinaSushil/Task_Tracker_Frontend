@@ -1,16 +1,50 @@
-# React + Vite
+# Task Tracker (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend application for Task Tracker appication, built with **React 19**, **Vite**, and styled with **Tailwind CSS v4**.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack & Dependencies
+- **Core**: React 19, JavaScript (ES6+)
+- **Build System**: Vite 8 with Babel React Compiler preset
+- **Styling**: Tailwind CSS v4 (`@tailwindcss/vite`)
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Follow these instructions to set up and run the project locally.
+
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) installed (recommended version: 18.x or higher).
+
+### Installation
+1. Clone the repository :
+   ```bash
+   git clone https://github.com/TimilsinaSushil/Task_Tracker_Frontend.git
+   cd Task_Tracker_Frontend
+   ```
+2. Install the package dependencies:
+   ```bash
+   npm install
+   ```
+
+### Running the Development Server
+To start the dev server locally:
+```bash
+npm run dev
+```
+The application will be accessible at `http://localhost:5173`.
+
+### Building for Production
+To build the application for production deployment (output will be in the `dist/` directory):
+```bash
+npm run build
+```
+
+### Preview Production Build
+To preview the production build locally:
+```bash
+npm run preview
+```
+
+
